@@ -1,0 +1,52 @@
+[
+  {
+    "id": "slow_centralised_decisions",
+    "title": "Slow, centralised decisions",
+    "statement": "Too many decisions and approvals go up the hierarchy, so work is slow."
+  },
+  {
+    "id": "silos_and_weak_collaboration",
+    "title": "Silos and weak collaboration",
+    "statement": "Teams and people work in separate groups and don't collaborate across them."
+  },
+  {
+    "id": "grantee_experience",
+    "title": "Poor grantee experience",
+    "statement": "Grantees find GNP slow and hard to work with, and want strategic support, not just funding."
+  },
+  {
+    "id": "unclear_roles_and_handoffs",
+    "title": "Unclear roles and late handoffs",
+    "statement": "Roles are unclear, and functions like contracting and legal come in too late."
+  },
+  {
+    "id": "skill_and_leadership_gaps",
+    "title": "Skill and leadership gaps",
+    "statement": "Staff and leaders lack skills beyond subject expertise, such as collaboration, coaching and leading people."
+  },
+  {
+    "id": "poor_internal_communication",
+    "title": "Weak internal communication",
+    "statement": "Communication is weak today, and communicating the change well will be critical."
+  },
+  {
+    "id": "resistance_and_change_readiness",
+    "title": "Resistance to change",
+    "statement": "Many staff resist change, scarred by past cuts or doubting it will last."
+  },
+  {
+    "id": "call_for_networked_teams",
+    "title": "Call for networked teams",
+    "statement": "Leaders want fluid, cross-functional teams that work across departments."
+  },
+  {
+    "id": "change_risks",
+    "title": "Risks of the change",
+    "statement": "The change risks split reporting lines, unequal workloads and losing touch with grantees."
+  },
+  {
+    "id": "strengths_to_preserve",
+    "title": "Strengths to preserve",
+    "statement": "Values, mission and colleagues are strengths the change must protect."
+  }
+]

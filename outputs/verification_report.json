@@ -1,0 +1,222 @@
+{
+  "headline": "76 passages (9 contain direct quotes) · 79 quotes and notes verified word-for-word · 0 failures",
+  "counts": {
+    "passages": 76,
+    "passages_with_quotes": 9,
+    "quotes_and_notes_verified": 79,
+    "theme_links": 77,
+    "failures": 0,
+    "passages_that_are_direct_quotes": 6,
+    "notes_containing_quotes": 3,
+    "quotes_inside_notes": 3,
+    "passages_in_more_than_one_theme": 1,
+    "rechecked": 77,
+    "recheck_failures": 0
+  },
+  "run": {
+    "model": "claude-opus-5-5",
+    "prompt": "extraction_v5.md",
+    "extracted_at": "2026-12-16T13:20:01+00:00",
+    "report_built_at": "2026-12-16T21:34:08+00:00"
+  },
+  "sources": [
+    {
+      "file": "interview_1_President_and_CEO.txt",
+      "speaker": "President & CEO"
+    },
+    {
+      "file": "interview_2_Chief_Operating_Officer.txt",
+      "speaker": "Chief Operating Officer"
+    },
+    {
+      "file": "interview_3_Head_of_Learning.txt",
+      "speaker": "Head of Learning"
+    },
+    {
+      "file": "interview_4_Head_of_Org_Effectiveness.txt",
+      "speaker": "Head of Org Effectiveness"
+    },
+    {
+      "file": "interview_5_Project_Manager.txt",
+      "speaker": "Project Manager"
+    }
+  ],
+  "matching_rule": [
+    "Normalise the extract and the source file the same way: curly double quotes become \", curly single quotes and apostrophes become ', en and em dashes become -, the ellipsis character … becomes ..., and every run of whitespace (spaces, tabs, line breaks) becomes one space, with the ends trimmed.",
+    "Require an exact, case-sensitive substring match. No fuzzy matching.",
+    "Map the match back to the original file's character positions; highlighting uses those positions.",
+    "The match must sit inside one line (one bullet). An extract that joins two passages, with \"...\" or by running across bullets, fails.",
+    "Quote type is decided from the file, not by the model: direct_quote if the whole match sits inside one pair of quotation marks (double, or single at a word boundary, so apostrophes in don't or it's do not count); otherwise interview_note. A quotation inside a note is recorded with its own positions."
+  ],
+  "by_speaker": [
+    {
+      "speaker": "President & CEO",
+      "file": "interview_1_President_and_CEO.txt",
+      "passages": 18,
+      "with_direct_quotes": 3
+    },
+    {
+      "speaker": "Chief Operating Officer",
+      "file": "interview_2_Chief_Operating_Officer.txt",
+      "passages": 13,
+      "with_direct_quotes": 2
+    },
+    {
+      "speaker": "Head of Learning",
+      "file": "interview_3_Head_of_Learning.txt",
+      "passages": 16,
+      "with_direct_quotes": 2
+    },
+    {
+      "speaker": "Head of Org Effectiveness",
+      "file": "interview_4_Head_of_Org_Effectiveness.txt",
+      "passages": 11,
+      "with_direct_quotes": 0
+    },
+    {
+      "speaker": "Project Manager",
+      "file": "interview_5_Project_Manager.txt",
+      "passages": 18,
+      "with_direct_quotes": 2
+    }
+  ],
+  "coverage": {
+    "by_speaker": [
+      {
+        "speaker": "President & CEO",
+        "file": "interview_1_President_and_CEO.txt",
+        "bullets": 35,
+        "bullets_used": 18,
+        "quotations": 6,
+        "quotations_used": 3
+      },
+      {
+        "speaker": "Chief Operating Officer",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "bullets": 30,
+        "bullets_used": 13,
+        "quotations": 4,
+        "quotations_used": 2
+      },
+      {
+        "speaker": "Head of Learning",
+        "file": "interview_3_Head_of_Learning.txt",
+        "bullets": 36,
+        "bullets_used": 16,
+        "quotations": 3,
+        "quotations_used": 2
+      },
+      {
+        "speaker": "Head of Org Effectiveness",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "bullets": 29,
+        "bullets_used": 11,
+        "quotations": 0,
+        "quotations_used": 0
+      },
+      {
+        "speaker": "Project Manager",
+        "file": "interview_5_Project_Manager.txt",
+        "bullets": 33,
+        "bullets_used": 18,
+        "quotations": 2,
+        "quotations_used": 2
+      }
+    ],
+    "total": {
+      "bullets": 163,
+      "bullets_used": 76,
+      "quotations": 15,
+      "quotations_used": 9
+    },
+    "unused_quotations": [
+      {
+        "speaker": "President & CEO",
+        "file": "interview_1_President_and_CEO.txt",
+        "line": 7,
+        "text": "I started 30 years ago as a controller, so a lot of the bureaucracy is my responsibility"
+      },
+      {
+        "speaker": "President & CEO",
+        "file": "interview_1_President_and_CEO.txt",
+        "line": 14,
+        "text": "My President's Discretionary Fund"
+      },
+      {
+        "speaker": "President & CEO",
+        "file": "interview_1_President_and_CEO.txt",
+        "line": 22,
+        "text": "command and control"
+      },
+      {
+        "speaker": "Chief Operating Officer",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "line": 10,
+        "text": "braided efforts to execute"
+      },
+      {
+        "speaker": "Chief Operating Officer",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "line": 14,
+        "text": "How do we show up to our grantees to drive systemic change?"
+      },
+      {
+        "speaker": "Head of Learning",
+        "file": "interview_3_Head_of_Learning.txt",
+        "line": 28,
+        "text": "How does the Foundation show up in these communities?"
+      }
+    ]
+  },
+  "failures": [],
+  "must_find": [
+    {
+      "phrase": "one person at the top having the answer",
+      "in_files": true,
+      "found": true,
+      "themes": [
+        "slow_centralised_decisions"
+      ]
+    },
+    {
+      "phrase": "The Community team won't speak to the Early Childhood Education Team",
+      "in_files": true,
+      "found": true,
+      "themes": [
+        "silos_and_weak_collaboration"
+      ]
+    },
+    {
+      "phrase": "very resistant to change",
+      "in_files": true,
+      "found": true,
+      "themes": [
+        "resistance_and_change_readiness"
+      ]
+    },
+    {
+      "phrase": "a lot of back and forth before we can make a decision",
+      "in_files": true,
+      "found": true,
+      "themes": [
+        "slow_centralised_decisions"
+      ]
+    },
+    {
+      "phrase": "the rumor mill starts",
+      "in_files": true,
+      "found": true,
+      "themes": [
+        "poor_internal_communication"
+      ]
+    },
+    {
+      "phrase": "Health would show up in New Mexico",
+      "in_files": true,
+      "found": true,
+      "themes": [
+        "silos_and_weak_collaboration"
+      ]
+    }
+  ]
+}

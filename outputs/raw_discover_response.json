@@ -1,0 +1,49 @@
+{
+  "model": "claude-opus-5-5",
+  "prompt": "discover_themes_v1.md",
+  "generated_at": "2026-12-16T13:01:12+00:00",
+  "output": {
+    "themes": [
+      {
+        "id": "slow_centralised_decisions",
+        "statement": "Decisions are slow and circular because too much, even routine approvals, goes up to the CEO and Executive Council, and there are no clear criteria for what should be escalated or who holds decision rights."
+      },
+      {
+        "id": "bureaucracy_and_hierarchy",
+        "statement": "A traditional hierarchy and layers of bureaucratic approvals stifle creativity and energy, so staff feel title and boss matter more than getting the work done."
+      },
+      {
+        "id": "silos_and_weak_collaboration",
+        "statement": "Teams work within their own departments, with separate plans, competing VPs and knowledge held as power, so programmes, policy, national and geographic work are not integrated internally even though the Foundation works cross-functionally externally."
+      },
+      {
+        "id": "grantee_experience",
+        "statement": "Grantees find the Foundation slow, convoluted, inconsistent and hard to partner with, and want faster grants, a single united face, and strategic support and community understanding alongside funding."
+      },
+      {
+        "id": "unclear_roles_and_handoffs",
+        "statement": "Roles, accountability and handoffs are unclear, so functions such as grant management, contracting and legal are brought in too late, work involves many touchpoints, and prioritisation and planning are weak."
+      },
+      {
+        "id": "skill_and_leadership_gaps",
+        "statement": "The organisation needs more generalists and people skilled in collaboration, communication, critical thinking, planning and people leadership, as many leaders and specialists were promoted or hired for subject expertise rather than these capabilities."
+      },
+      {
+        "id": "poor_internal_communication",
+        "statement": "Internal communication about changes, roles and decisions is weak, which fuels rumours and undermines effectiveness, so communicating the change well will be critical."
+      },
+      {
+        "id": "resistance_and_change_readiness",
+        "statement": "Many staff and some executives are resistant to change, scarred by past cuts or sceptical that this is a passing CEO initiative, so people will need to be brought along with clarity on how they fit, practical implementation and piloting."
+      },
+      {
+        "id": "networked_team_design_risks",
+        "statement": "Moving to fluid, cross-functional or matrixed teams raises risks around split reporting lines, equity in who gets pulled onto projects, tools and staying connected to grantees."
+      },
+      {
+        "id": "strengths_to_preserve",
+        "statement": "Core values, mission, legacy, the community engagement model and passionate, diverse, mission-driven colleagues are strengths that the change must protect."
+      }
+    ]
+  }
+}

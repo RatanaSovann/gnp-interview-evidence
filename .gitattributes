@@ -1,0 +1,3 @@
+# Extract positions are character offsets into these files: keep their bytes (and line endings) exactly as is.
+data/interviews/*.txt -text
+outputs/** -text

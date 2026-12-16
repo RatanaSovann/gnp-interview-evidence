@@ -1,0 +1,13 @@
+# Original case files (kept locally, not published)
+RAW files/
+data/fact_pack/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

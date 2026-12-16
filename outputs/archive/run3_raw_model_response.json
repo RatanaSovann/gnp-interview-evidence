@@ -1,0 +1,417 @@
+{
+  "model": "claude-opus-5-5",
+  "prompt": "extraction_v3.md",
+  "generated_at": "2026-12-16T13:07:25+00:00",
+  "output": {
+    "extracts": [
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "We just don't deliver well. The hierarchy causes leadership to struggle with how to get approvals",
+        "reason": "Hierarchy slows approvals."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "\"Our current structure relies too much on 'one person at the top having the answer'\"",
+        "reason": "Decisions concentrated at the top."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "CEO often has to sign off on something that has already been approved (e.g. vendor contracts or vacation approvals shouldn't go up to the CEO)",
+        "reason": "Trivial approvals escalate to CEO."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "Our bureaucracy is a major time suck — need to start over with simplifying in mind to get to best outcome",
+        "reason": "Bureaucracy wastes time."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Decision Making (at the EC level)",
+        "reason": "Decisions held at executive level are a barrier."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "We need to set out better criteria for what types of decisions need to get escalated to the CEO",
+        "reason": "Too many decisions escalated to CEO."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Painful slow decision-making process",
+        "reason": "Slow decisions."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "A lot of things go up to the CEO & Executive Council, they may postpone a decision to the next meeting two weeks away",
+        "reason": "Escalation delays decisions."
+      },
+      {
+        "theme_id": "slow_centralised_decisions",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Example: Pulse Questions — the number of times the questions were reviewed by Core Team and Exec Council in a very circular way",
+        "reason": "Circular executive review."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Barriers to achieving the mission? We're getting better but people work within their departments. \"The Community team won't speak to the Early Childhood Education Team\"",
+        "reason": "Teams don't work across departments."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Because they're stuck within that unit, they're making up their own work",
+        "reason": "Unit isolation."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "The concept of cross-functional ways of working isn't new to us, that's how we operate externally but not how we operate internally",
+        "reason": "No internal cross-functional working."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Challenge of protecting silos — people knowledge is used as power; can make progress slow and difficult. Department = home; we need to change this",
+        "reason": "Silo protection."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "There are cliques — some by tenure, some by programs.",
+        "reason": "Cliques divide staff."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Each team has its own strategic planning process — silos off doing their own thing",
+        "reason": "Separate plans per team."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Leaders are a lot more aware of what each other are doing, but still operate very much in silos",
+        "reason": "Leaders in silos."
+      },
+      {
+        "theme_id": "silos_and_weak_collaboration",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "There are high tensions over where dollars are spent, and getting mindshare of the leadership team",
+        "reason": "Competing VPs."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Grantees want to see more of us, we are very slow, not responsive and are taking way too long",
+        "reason": "Grantees find GNP slow."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "\"Health would show up in New Mexico and Education would show up in NM. So there wasn't a unified GNP foundation to the community there, there were multiple GNP Foundations\"",
+        "reason": "No united face to grantees."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Wanting the Foundation to show a united face",
+        "reason": "Grantees want one face."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Granting process takes too long",
+        "reason": "Slow granting."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Grant strategies aren't clear — not clear on what we're funding and why (not consistent between teams)",
+        "reason": "Inconsistency across teams."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Foundation isn't proactive or responsive",
+        "reason": "Unresponsive."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Processes are too convoluted",
+        "reason": "Convoluted processes for grantees."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Every two years we do a staff perception survey and a grantee perception survey — low grantee/customer satisfaction",
+        "reason": "Low grantee satisfaction."
+      },
+      {
+        "theme_id": "grantee_experience",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Grantees (who are our customers) want to see grants processed faster",
+        "reason": "Want faster grants."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "E.g. If we need the contract services team to rush deliver something, the contracting person gets blindsided because they weren't at the table and coordinated at the outset",
+        "reason": "Contracting brought in too late."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "Old paradigm: who has lead accountability for Community team? Regional lead, education expert, specialist in community engagement?",
+        "reason": "Unclear accountability."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "BUT until we know what shifting roles and duties looks like, people won't be aligned",
+        "reason": "Roles unclear."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Program Manager, Officer, Specialist — what are the differences?",
+        "reason": "Role confusion."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Grant Services — comes in too late with questions; due diligence around whether the budget matches the org plan, analysis of financial structure, meeting IRS requirements",
+        "reason": "Grant services involved late."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Decisional responsibility is not stated",
+        "reason": "Unclear decision roles."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Grant Management Department — whether it be lobbying, effectiveness, or tax implications, this group can hold up the grantmaking process, which frustrates the program officers",
+        "reason": "Late-stage holdups."
+      },
+      {
+        "theme_id": "unclear_roles_and_handoffs",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "\"Right now there's a lot of back and forth before we can make a decision, the Family Health Team would have to work with the Geography, would have to loop in their supervisors, grant management department, legal team for advice — lots of touchpoints across the organization\"",
+        "reason": "Many handoffs incl. legal."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Our leaders have evolved from program officers, but they can't lead people",
+        "reason": "Promoted experts can't lead."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "We need people who are generalists who can work across communities — people who can work with and energize people",
+        "reason": "Need collaborative generalists."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "Some will just lack the capacity and skills to function as part of a multi-disciplinary team",
+        "reason": "Lack collaboration skills."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "We used to hire program experts with deep knowledge (Academia model)",
+        "reason": "Hiring for expertise."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Diplomacy / relationship management (internal and external)",
+        "reason": "Relationship skill gap."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Coaching — give and receive feedback",
+        "reason": "Coaching skill gap."
+      },
+      {
+        "theme_id": "skill_and_leadership_gaps",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "We may hire someone who knows great food policy, but who isn't a great communicator or presenter",
+        "reason": "Hire for expertise over communication."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "Very time consuming — and even with this we sometimes fail to make and communicate decisions",
+        "reason": "Decisions not communicated."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "People had a reorganized org for a year without announcing it or what the new roles are for contact points",
+        "reason": "Reorg not announced."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "When someone is let go, the announcement is made but no supporting plan is provided",
+        "reason": "Poor change communication."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "It's the change communication that really impairs effectiveness",
+        "reason": "Change communication weak."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Largest internal barrier is internal communications — that team has been restructured a few times",
+        "reason": "Internal comms biggest barrier."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "\"Pretty soon 50 people start hearing about this project and in lieu of any clear communications, the rumor mill starts\"",
+        "reason": "Rumours fill gap."
+      },
+      {
+        "theme_id": "poor_internal_communication",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Messaging to staff and grantees is lacking",
+        "reason": "Messaging lacking."
+      },
+      {
+        "theme_id": "resistance_and_change_readiness",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "\"As an organization we are very resistant to change — no one wants to change what they do or how they do it. Inertia is a dominating force and it takes a lot for us to break out of old ways of working\"",
+        "reason": "Resistance to change."
+      },
+      {
+        "theme_id": "resistance_and_change_readiness",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "Thirds — a third are committed to the need for change, a third are willing and open, a third will be resistors — needing a lot of work (some know what the change implies and won't like it)",
+        "reason": "A third will resist."
+      },
+      {
+        "theme_id": "resistance_and_change_readiness",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "This will be a huge change for frontline staff — it's a bigger deal than we realize",
+        "reason": "Readiness concern."
+      },
+      {
+        "theme_id": "resistance_and_change_readiness",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "A lot of people are relics and they are resistant to change — even the executives",
+        "reason": "Resistance incl. execs."
+      },
+      {
+        "theme_id": "resistance_and_change_readiness",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "People are scarred by the 'lean down' back in 2009-10",
+        "reason": "Scarred by past cuts."
+      },
+      {
+        "theme_id": "resistance_and_change_readiness",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Perceived notion that this might be CEO's flavor of the year",
+        "reason": "Doubt change will last."
+      },
+      {
+        "theme_id": "call_for_networked_teams",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Networked teams should be always fluid",
+        "reason": "Fluid networked teams."
+      },
+      {
+        "theme_id": "call_for_networked_teams",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Worked across many audit teams, we could do that here to tap into the talent that each project needs",
+        "reason": "Project-based teams."
+      },
+      {
+        "theme_id": "call_for_networked_teams",
+        "file": "interview_2_Chief_Operating_Officer.txt",
+        "text": "May need to bring in specialists and experts as needed — cross-functional teams would need to be empowered to pull in the resources to get it done",
+        "reason": "Cross-functional teams."
+      },
+      {
+        "theme_id": "call_for_networked_teams",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "\"The focusing on one's own domain is well intentioned but not helpful to delivering effectively as an organization — the collaborative approach to the strategy papers demonstrated what can happen when people work across teams\"",
+        "reason": "Cross-team work benefits."
+      },
+      {
+        "theme_id": "call_for_networked_teams",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Mantra of CEO — how do we get integrated work done better?",
+        "reason": "Integrated work."
+      },
+      {
+        "theme_id": "networked_team_design_risks",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Could lose the connection to our grantees — become out of touch",
+        "reason": "Losing touch with grantees."
+      },
+      {
+        "theme_id": "networked_team_design_risks",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Equity — top people often get pulled onto special projects, how do you pull everyone into this networked team?",
+        "reason": "Unequal workloads."
+      },
+      {
+        "theme_id": "networked_team_design_risks",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Program officers — matrixed — time spent on two teams, how do I split my time? How do my two supervisors split the time?",
+        "reason": "Split reporting lines."
+      },
+      {
+        "theme_id": "strengths_to_preserve",
+        "file": "interview_1_President_and_CEO.txt",
+        "text": "Core values: should be preserved",
+        "reason": "Values to keep."
+      },
+      {
+        "theme_id": "strengths_to_preserve",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Organizational DNA — values",
+        "reason": "Values strength."
+      },
+      {
+        "theme_id": "strengths_to_preserve",
+        "file": "interview_3_Head_of_Learning.txt",
+        "text": "Mission driven",
+        "reason": "Mission strength."
+      },
+      {
+        "theme_id": "strengths_to_preserve",
+        "file": "interview_4_Head_of_Org_Effectiveness.txt",
+        "text": "Passionate people — that passion becomes a part of our culture and how we get work done",
+        "reason": "People strength."
+      },
+      {
+        "theme_id": "strengths_to_preserve",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Surveys tell us — people love the diversity and knowledge and experiences of their colleagues, the top positive is always peers",
+        "reason": "Colleagues valued."
+      },
+      {
+        "theme_id": "strengths_to_preserve",
+        "file": "interview_5_Project_Manager.txt",
+        "text": "Legacy is very important — incl. vision, mission and values",
+        "reason": "Mission and values."
+      }
+    ]
+  }
+}
