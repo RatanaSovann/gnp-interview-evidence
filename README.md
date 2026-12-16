@@ -1,4 +1,4 @@
-**Run it:** `pip install -r requirements.txt` then `streamlit run app.py`, which opens the latest results at http://localhost:8501 (set `ANTHROPIC_API_KEY` to ask questions or re-run the pipeline).
+**Live app:** https://gnp-interview-evidence.streamlit.app · **Run locally:** `pip install -r requirements.txt` then `streamlit run app.py` (set `ANTHROPIC_API_KEY` to ask questions or re-run the pipeline).
 
 # Interview evidence pipeline
 
@@ -73,9 +73,13 @@ The report and the app re-check every stored extract against the files each time
 
 ## Deploying (Streamlit Community Cloud)
 
-Point a new app at this repo with `app.py` as the entry file, and add `ANTHROPIC_API_KEY` under the app's
-Secrets. The committed `outputs/` are what the app shows on load. A re-run from the deployed app works, but its
-results are lost when the app restarts, so run the pipeline locally and commit `outputs/` to update them.
+Point a new app at this repo with `app.py` as the entry file (Python 3.12), and add `ANTHROPIC_API_KEY` under the
+app's Secrets so the Ask box works. The committed `outputs/` are what the app shows on load.
+
+The **Re-run** button is opt-in: it only appears when `ALLOW_RERUN = true` is set (environment or secrets). Leave
+it off on a public deployment, so visitors can't start full model runs on your key; its results would be lost on
+restart anyway. To update the deployed results, run `python run_pipeline.py` locally and commit `outputs/`.
+Locally, put `ALLOW_RERUN = true` in `.streamlit/secrets.toml` (git-ignored) to get the button.
 
 ## Process log
 

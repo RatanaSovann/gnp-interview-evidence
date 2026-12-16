@@ -16,6 +16,7 @@ def app(monkeypatch):
     if not (PROJECT_ROOT / "outputs" / "verification_report.json").exists():
         pytest.skip("no saved outputs; run the pipeline first")
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("ALLOW_RERUN", "true")
     return AppTest.from_file(APP, default_timeout=30).run()
 
 
@@ -117,3 +118,14 @@ def test_header_and_proof_show_bullet_coverage(app):
     t = cov["total"]
     assert any(f"{t['bullets_used']} of {t['bullets']} bullets used" in m.value for m in app.markdown)
     assert any("## Coverage" in m.value and "Quotations not used in any theme" in m.value for m in app.markdown)
+
+
+@pytest.mark.parametrize("value, shown", [("false", False), ("true", True)])
+def test_rerun_button_only_when_allowed(monkeypatch, value, shown):
+    if not (PROJECT_ROOT / "outputs" / "verification_report.json").exists():
+        pytest.skip("no saved outputs")
+    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
+    monkeypatch.setenv("ALLOW_RERUN", value)
+    app = AppTest.from_file(APP, default_timeout=30).run()
+    assert not app.exception
+    assert any(b.label == "Re-run pipeline on the files" for b in app.sidebar.button) is shown

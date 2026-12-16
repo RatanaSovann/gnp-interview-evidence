@@ -83,6 +83,19 @@ def load_api_key() -> bool:
     return True
 
 
+def rerun_allowed() -> bool:
+    """The re-run button is opt-in: ALLOW_RERUN in the environment or Streamlit secrets. It is off on the public
+    deployment, so visitors can't start a full model run on the owner's key. Locally it's set in
+    .streamlit/secrets.toml (git-ignored)."""
+    value = os.environ.get("ALLOW_RERUN")
+    if value is None:
+        try:
+            value = st.secrets.get("ALLOW_RERUN")
+        except Exception:  # no secrets file
+            value = None
+    return str(value).strip().lower() in ("1", "true", "yes")
+
+
 def speaker_labels(interviews: list[Interview]) -> dict[str, str]:
     """Short display name per speaker, from data/speaker_labels.json; full names if missing or not unique."""
     labels = json.loads(LABELS_FILE.read_text(encoding="utf-8")) if LABELS_FILE.exists() else {}
@@ -344,9 +357,13 @@ def main() -> None:
 
     with st.sidebar:
         st.header("Pipeline")
-        st.caption("Re-run reads the interview files, asks the model to sort evidence into the themes in "
-                   "themes.json, verifies every extract, and rebuilds the report and matrix (about a minute).")
-        if st.button("Re-run pipeline on the files", type="primary", disabled=not has_key):
+        if not rerun_allowed():
+            st.caption("Showing the saved results of the last pipeline run. Re-running is switched off here; "
+                       "run `python run_pipeline.py` locally to re-run on the files.")
+        else:
+            st.caption("Re-run reads the interview files, asks the model to sort evidence into the themes in "
+                       "themes.json, verifies every extract, and rebuilds the report and matrix (about a minute).")
+        if rerun_allowed() and st.button("Re-run pipeline on the files", type="primary", disabled=not has_key):
             with st.spinner("Running the pipeline..."):
                 proc = run_pipeline()
             (st.success if proc.returncode == 0 else st.error)(
