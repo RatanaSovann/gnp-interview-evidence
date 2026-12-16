@@ -76,10 +76,16 @@ The report and the app re-check every stored extract against the files each time
 Point a new app at this repo with `app.py` as the entry file (Python 3.12), and add `ANTHROPIC_API_KEY` under the
 app's Secrets so the Ask box works. The committed `outputs/` are what the app shows on load.
 
-The **Re-run** button is opt-in: it only appears when `ALLOW_RERUN = true` is set (environment or secrets). Leave
-it off on a public deployment, so visitors can't start full model runs on your key; its results would be lost on
-restart anyway. To update the deployed results, run `python run_pipeline.py` locally and commit `outputs/`.
-Locally, put `ALLOW_RERUN = true` in `.streamlit/secrets.toml` (git-ignored) to get the button.
+The **Re-run** button starts a full model run on your key, so it is locked unless you set it up:
+
+| Setting (environment or Streamlit secrets) | Re-run button |
+|---|---|
+| `ALLOW_RERUN = true` | Works for anyone with the app. Use locally (`.streamlit/secrets.toml`, git-ignored). |
+| `RERUN_PASSCODE = "..."` | Works only with the passcode. Use on the public deployment; give the passcode to reviewers. |
+| neither | Shown but locked. |
+
+A re-run on the deployed app is lost when the app restarts. To update the results it shows on load, run
+`python run_pipeline.py` locally and commit `outputs/`.
 
 ## Process log
 

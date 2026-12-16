@@ -120,12 +120,34 @@ def test_header_and_proof_show_bullet_coverage(app):
     assert any("## Coverage" in m.value and "Quotations not used in any theme" in m.value for m in app.markdown)
 
 
-@pytest.mark.parametrize("value, shown", [("false", False), ("true", True)])
-def test_rerun_button_only_when_allowed(monkeypatch, value, shown):
+def _app_with(monkeypatch, **env):
     if not (PROJECT_ROOT / "outputs" / "verification_report.json").exists():
         pytest.skip("no saved outputs")
-    monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
-    monkeypatch.setenv("ALLOW_RERUN", value)
-    app = AppTest.from_file(APP, default_timeout=30).run()
+    for name in ("ANTHROPIC_API_KEY", "ALLOW_RERUN", "RERUN_PASSCODE"):
+        monkeypatch.setenv(name, env.get(name, ""))  # set even when empty, so a local secrets file can't leak in
+    return AppTest.from_file(APP, default_timeout=30).run()
+
+
+def _rerun(app):
+    return next(b for b in app.sidebar.button if b.label == "Re-run pipeline on the files")
+
+
+def test_rerun_locked_when_nothing_is_set(monkeypatch):
+    app = _app_with(monkeypatch, ANTHROPIC_API_KEY="test-not-a-real-key")
     assert not app.exception
-    assert any(b.label == "Re-run pipeline on the files" for b in app.sidebar.button) is shown
+    assert _rerun(app).disabled                      # button is visible but can't be used
+    assert not app.sidebar.text_input                # no passcode box
+
+
+def test_rerun_needs_the_right_passcode(monkeypatch):
+    app = _app_with(monkeypatch, ANTHROPIC_API_KEY="test-not-a-real-key", RERUN_PASSCODE="open-sesame")
+    assert not _rerun(app).disabled
+    app.sidebar.text_input(key="rerun_code").input("wrong")
+    _rerun(app).click().run()
+    assert not app.exception
+    assert any("Wrong passcode" in e.value for e in app.sidebar.error)   # and the pipeline did not start
+
+
+def test_rerun_open_locally(monkeypatch):
+    app = _app_with(monkeypatch, ANTHROPIC_API_KEY="test-not-a-real-key", ALLOW_RERUN="true")
+    assert not _rerun(app).disabled and not app.sidebar.text_input

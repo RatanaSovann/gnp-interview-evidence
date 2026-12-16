@@ -11,6 +11,7 @@ Display-only inputs (none is specific to one client, and both are optional):
   data/speaker_labels.json  short names for the speakers in the heatmap; without it, the full names are used.
 """
 
+import hmac
 import json
 import os
 import subprocess
@@ -83,17 +84,26 @@ def load_api_key() -> bool:
     return True
 
 
-def rerun_allowed() -> bool:
-    """The re-run button is opt-in: ALLOW_RERUN in the environment or Streamlit secrets. It is off on the public
-    deployment, so visitors can't start a full model run on the owner's key. Locally it's set in
-    .streamlit/secrets.toml (git-ignored)."""
-    value = os.environ.get("ALLOW_RERUN")
+def setting(name: str) -> str | None:
+    """A setting from the environment, else from Streamlit secrets; None if neither has it."""
+    value = os.environ.get(name)
     if value is None:
         try:
-            value = st.secrets.get("ALLOW_RERUN")
+            value = st.secrets.get(name)
         except Exception:  # no secrets file
             value = None
-    return str(value).strip().lower() in ("1", "true", "yes")
+    return None if value is None else str(value)
+
+
+def rerun_mode() -> str:
+    """Who may press Re-run. Each click is a full model run on the owner's key, so it is locked unless set up:
+      open      ALLOW_RERUN is true (local use; set in the git-ignored .streamlit/secrets.toml)
+      passcode  RERUN_PASSCODE is set (the public deployment): the right passcode is needed to start a run
+      locked    neither is set: the button shows but can't be used
+    """
+    if (setting("ALLOW_RERUN") or "").strip().lower() in ("1", "true", "yes"):
+        return "open"
+    return "passcode" if (setting("RERUN_PASSCODE") or "").strip() else "locked"
 
 
 def speaker_labels(interviews: list[Interview]) -> dict[str, str]:
@@ -357,13 +367,17 @@ def main() -> None:
 
     with st.sidebar:
         st.header("Pipeline")
-        if not rerun_allowed():
-            st.caption("Showing the saved results of the last pipeline run. Re-running is switched off here; "
-                       "run `python run_pipeline.py` locally to re-run on the files.")
-        else:
-            st.caption("Re-run reads the interview files, asks the model to sort evidence into the themes in "
-                       "themes.json, verifies every extract, and rebuilds the report and matrix (about a minute).")
-        if rerun_allowed() and st.button("Re-run pipeline on the files", type="primary", disabled=not has_key):
+        st.caption("Re-run reads the interview files, asks the model to sort evidence into the themes in "
+                   "themes.json, verifies every extract, and rebuilds the report and matrix (about a minute).")
+        mode = rerun_mode()
+        code = st.text_input("Passcode", type="password", key="rerun_code") if mode == "passcode" else ""
+        clicked = st.button("Re-run pipeline on the files", type="primary",
+                            disabled=not has_key or mode == "locked")
+        if mode == "locked":
+            st.caption("Re-running is locked on this deployment. Run `python run_pipeline.py` locally.")
+        if clicked and mode == "passcode" and not hmac.compare_digest(code.strip(), setting("RERUN_PASSCODE").strip()):
+            st.error("Wrong passcode. Nothing was run.")
+        elif clicked:
             with st.spinner("Running the pipeline..."):
                 proc = run_pipeline()
             (st.success if proc.returncode == 0 else st.error)(

@@ -187,3 +187,6 @@
   "command and control" and "I started 30 years ago as a controller..." - worth a look as possible missed evidence.
 - Report rebuilt with `run_pipeline.py --outputs-only` (no model call). Test on a made-up interview checks totals
   don't depend on extracts.
+
+## Re-run on the deployed app: passcode
+- Hiding Re-run on the cloud app broke the CLAUDE.md requirement ("a button to re-run the pipeline on the files live"). Now: ALLOW_RERUN=true -> open (local); RERUN_PASSCODE set -> passcode needed (deployment, checked with hmac.compare_digest); neither -> shown but locked. Safe default: forgetting the passcode never opens it to everyone.
